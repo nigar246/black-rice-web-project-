@@ -1,0 +1,9 @@
+{
+  "name": "Black Rice Farming Management",
+  "description": "A smart management system for black rice farming featuring farmer management, buyer marketplace, and agricultural support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Real-time marketplace",
+    "Role-based dashboards"
+  ]
+}
